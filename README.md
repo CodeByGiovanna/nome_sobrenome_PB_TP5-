@@ -11,6 +11,17 @@ Academic project developed in Python for collecting data from Wikipedia using we
 * SQLite
 * SQL
 
+## How to Run
+
+1. Clone the repository
+2. Install dependencies
+3. Open the notebook
+4. Execute all cells
+
+```bash
+pip install pandas beautifulsoup4 sqlalchemy
+```
+
 ## Project Overview
 
 The crawler accesses the Wikipedia list of programming languages and visits individual language pages.
